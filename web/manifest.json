@@ -1,0 +1,35 @@
+{
+    "name": "BloomBoost",
+    "short_name": "BloomBoost",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#1e5238",
+    "theme_color": "#1e5238",
+    "description": "IoT-Based Smart Garden Monitoring & Plant Suggestion System for Sri Lanka",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/App%20logo.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/App%20logo.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/App%20logo.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/App%20logo.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
