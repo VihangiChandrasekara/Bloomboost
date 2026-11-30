@@ -1,0 +1,672 @@
+{
+  "Apple Scab Leaf": {
+    "raw_name": "Apple Scab Leaf",
+    "plant_name": "Apple",
+    "health_status": "DISEASED",
+    "condition": "Scab",
+    "is_healthy": false,
+    "display_name": "Apple \u2014 Scab",
+    "treatment": "Apply captan or myclobutanil fungicide in early morning. Rake and dispose of infected fallen leaves.",
+    "class_index": 0
+  },
+  "Apple leaf": {
+    "raw_name": "Apple leaf",
+    "plant_name": "Apple",
+    "health_status": "DISEASED",
+    "condition": "Leaf Spot / Fungal Disease",
+    "is_healthy": false,
+    "display_name": "Apple \u2014 Leaf Spot / Fungal Disease",
+    "treatment": "Apply broad-spectrum organic copper fungicide and ensure proper sunlight and airflow.",
+    "class_index": 1
+  },
+  "Apple rust leaf": {
+    "raw_name": "Apple rust leaf",
+    "plant_name": "Apple",
+    "health_status": "DISEASED",
+    "condition": "Rust Disease",
+    "is_healthy": false,
+    "display_name": "Apple \u2014 Rust Disease",
+    "treatment": "Apply strobilurin or triazole fungicide when pustules first appear on leaf undersides.",
+    "class_index": 2
+  },
+  "Apple,Black_Rot": {
+    "raw_name": "Apple,Black_Rot",
+    "plant_name": "Apple",
+    "health_status": "DISEASED",
+    "condition": "Black Rot",
+    "is_healthy": false,
+    "display_name": "Apple \u2014 Black Rot",
+    "treatment": "Prune affected branches/vines. Apply captan or copper fungicide before rainy weather periods.",
+    "class_index": 3
+  },
+  "Apple,Cedar_Rust": {
+    "raw_name": "Apple,Cedar_Rust",
+    "plant_name": "Apple",
+    "health_status": "DISEASED",
+    "condition": "Cedar Apple Rust",
+    "is_healthy": false,
+    "display_name": "Apple \u2014 Cedar Apple Rust",
+    "treatment": "Apply myclobutanil or sulfur fungicide at bud break. Remove nearby alternate host cedar plants.",
+    "class_index": 4
+  },
+  "Apple,Healthy": {
+    "raw_name": "Apple,Healthy",
+    "plant_name": "Apple",
+    "health_status": "HEALTHY",
+    "condition": "Healthy",
+    "is_healthy": true,
+    "display_name": "Apple \u2014 Healthy",
+    "treatment": "Apple foliage is healthy with no pathogen lesions detected. Continue current watering and sunlight care routine.",
+    "class_index": 5
+  },
+  "Apple,Scab": {
+    "raw_name": "Apple,Scab",
+    "plant_name": "Apple",
+    "health_status": "DISEASED",
+    "condition": "Scab",
+    "is_healthy": false,
+    "display_name": "Apple \u2014 Scab",
+    "treatment": "Apply captan or myclobutanil fungicide in early morning. Rake and dispose of infected fallen leaves.",
+    "class_index": 6
+  },
+  "Bell_pepper leaf": {
+    "raw_name": "Bell_pepper leaf",
+    "plant_name": "Bell Pepper",
+    "health_status": "DISEASED",
+    "condition": "Leaf Spot / Fungal Disease",
+    "is_healthy": false,
+    "display_name": "Bell Pepper \u2014 Leaf Spot / Fungal Disease",
+    "treatment": "Apply broad-spectrum organic copper fungicide and ensure proper sunlight and airflow.",
+    "class_index": 7
+  },
+  "Bell_pepper leaf spot": {
+    "raw_name": "Bell_pepper leaf spot",
+    "plant_name": "Bell Pepper",
+    "health_status": "DISEASED",
+    "condition": "Leaf Spot / Fungal Disease",
+    "is_healthy": false,
+    "display_name": "Bell Pepper \u2014 Leaf Spot / Fungal Disease",
+    "treatment": "Apply broad-spectrum organic copper fungicide and ensure proper sunlight and airflow.",
+    "class_index": 8
+  },
+  "Blueberry leaf": {
+    "raw_name": "Blueberry leaf",
+    "plant_name": "Blueberry",
+    "health_status": "DISEASED",
+    "condition": "Leaf Spot / Fungal Disease",
+    "is_healthy": false,
+    "display_name": "Blueberry \u2014 Leaf Spot / Fungal Disease",
+    "treatment": "Apply broad-spectrum organic copper fungicide and ensure proper sunlight and airflow.",
+    "class_index": 9
+  },
+  "Blueberry,Healthy": {
+    "raw_name": "Blueberry,Healthy",
+    "plant_name": "Blueberry",
+    "health_status": "HEALTHY",
+    "condition": "Healthy",
+    "is_healthy": true,
+    "display_name": "Blueberry \u2014 Healthy",
+    "treatment": "Blueberry foliage is healthy with no pathogen lesions detected. Continue current watering and sunlight care routine.",
+    "class_index": 10
+  },
+  "Cherry leaf": {
+    "raw_name": "Cherry leaf",
+    "plant_name": "Cherry",
+    "health_status": "DISEASED",
+    "condition": "Leaf Spot / Fungal Disease",
+    "is_healthy": false,
+    "display_name": "Cherry \u2014 Leaf Spot / Fungal Disease",
+    "treatment": "Apply broad-spectrum organic copper fungicide and ensure proper sunlight and airflow.",
+    "class_index": 11
+  },
+  "Cherry(Including_Sour),Healthy": {
+    "raw_name": "Cherry(Including_Sour),Healthy",
+    "plant_name": "Cherry",
+    "health_status": "HEALTHY",
+    "condition": "Healthy",
+    "is_healthy": true,
+    "display_name": "Cherry \u2014 Healthy",
+    "treatment": "Cherry foliage is healthy with no pathogen lesions detected. Continue current watering and sunlight care routine.",
+    "class_index": 12
+  },
+  "Cherry(Including_Sour),Powdery_Mildew": {
+    "raw_name": "Cherry(Including_Sour),Powdery_Mildew",
+    "plant_name": "Cherry",
+    "health_status": "DISEASED",
+    "condition": "Powdery Mildew",
+    "is_healthy": false,
+    "display_name": "Cherry \u2014 Powdery Mildew",
+    "treatment": "Spray potassium bicarbonate or bio-fungicidal neem oil. Ensure adequate sunlight penetration.",
+    "class_index": 13
+  },
+  "Corn Gray leaf spot": {
+    "raw_name": "Corn Gray leaf spot",
+    "plant_name": "Corn (Maize)",
+    "health_status": "DISEASED",
+    "condition": "Cercospora Gray Leaf Spot",
+    "is_healthy": false,
+    "display_name": "Corn (Maize) \u2014 Cercospora Gray Leaf Spot",
+    "treatment": "Apply pyraclostrobin or azoxystrobin fungicide and practice annual crop rotation.",
+    "class_index": 14
+  },
+  "Corn leaf blight": {
+    "raw_name": "Corn leaf blight",
+    "plant_name": "Corn (Maize)",
+    "health_status": "DISEASED",
+    "condition": "Leaf Blight",
+    "is_healthy": false,
+    "display_name": "Corn (Maize) \u2014 Leaf Blight",
+    "treatment": "Apply mancozeb or copper-based broad-spectrum fungicide and avoid wetting foliage when watering.",
+    "class_index": 15
+  },
+  "Corn rust leaf": {
+    "raw_name": "Corn rust leaf",
+    "plant_name": "Corn (Maize)",
+    "health_status": "DISEASED",
+    "condition": "Rust Disease",
+    "is_healthy": false,
+    "display_name": "Corn (Maize) \u2014 Rust Disease",
+    "treatment": "Apply strobilurin or triazole fungicide when pustules first appear on leaf undersides.",
+    "class_index": 16
+  },
+  "Corn(Maize),Cercospora_Gray_leaf_spot": {
+    "raw_name": "Corn(Maize),Cercospora_Gray_leaf_spot",
+    "plant_name": "Corn (Maize)",
+    "health_status": "DISEASED",
+    "condition": "Cercospora Gray Leaf Spot",
+    "is_healthy": false,
+    "display_name": "Corn (Maize) \u2014 Cercospora Gray Leaf Spot",
+    "treatment": "Apply pyraclostrobin or azoxystrobin fungicide and practice annual crop rotation.",
+    "class_index": 17
+  },
+  "Corn(Maize),Common_Rust": {
+    "raw_name": "Corn(Maize),Common_Rust",
+    "plant_name": "Corn (Maize)",
+    "health_status": "DISEASED",
+    "condition": "Rust Disease",
+    "is_healthy": false,
+    "display_name": "Corn (Maize) \u2014 Rust Disease",
+    "treatment": "Apply strobilurin or triazole fungicide when pustules first appear on leaf undersides.",
+    "class_index": 18
+  },
+  "Corn(Maize),Northern_Leaf_Blight": {
+    "raw_name": "Corn(Maize),Northern_Leaf_Blight",
+    "plant_name": "Corn (Maize)",
+    "health_status": "DISEASED",
+    "condition": "Leaf Blight",
+    "is_healthy": false,
+    "display_name": "Corn (Maize) \u2014 Leaf Blight",
+    "treatment": "Apply mancozeb or copper-based broad-spectrum fungicide and avoid wetting foliage when watering.",
+    "class_index": 19
+  },
+  "Corn(Maize),healthy": {
+    "raw_name": "Corn(Maize),healthy",
+    "plant_name": "Corn (Maize)",
+    "health_status": "HEALTHY",
+    "condition": "Healthy",
+    "is_healthy": true,
+    "display_name": "Corn (Maize) \u2014 Healthy",
+    "treatment": "Corn (Maize) foliage is healthy with no pathogen lesions detected. Continue current watering and sunlight care routine.",
+    "class_index": 20
+  },
+  "Grape,Black_Rot": {
+    "raw_name": "Grape,Black_Rot",
+    "plant_name": "Grape",
+    "health_status": "DISEASED",
+    "condition": "Black Rot",
+    "is_healthy": false,
+    "display_name": "Grape \u2014 Black Rot",
+    "treatment": "Prune affected branches/vines. Apply captan or copper fungicide before rainy weather periods.",
+    "class_index": 21
+  },
+  "Grape,Esca_(Black_Measles)": {
+    "raw_name": "Grape,Esca_(Black_Measles)",
+    "plant_name": "Grape",
+    "health_status": "DISEASED",
+    "condition": "Esca (Black Measles)",
+    "is_healthy": false,
+    "display_name": "Grape \u2014 Esca (Black Measles)",
+    "treatment": "Prune infected vine arms back to healthy wood and protect pruning wounds with sealant.",
+    "class_index": 22
+  },
+  "Grape,Healthy": {
+    "raw_name": "Grape,Healthy",
+    "plant_name": "Grape",
+    "health_status": "HEALTHY",
+    "condition": "Healthy",
+    "is_healthy": true,
+    "display_name": "Grape \u2014 Healthy",
+    "treatment": "Grape foliage is healthy with no pathogen lesions detected. Continue current watering and sunlight care routine.",
+    "class_index": 23
+  },
+  "Grape,Leaf_Blight_(Isariopsis_Leaf_Spot)": {
+    "raw_name": "Grape,Leaf_Blight_(Isariopsis_Leaf_Spot)",
+    "plant_name": "Grape",
+    "health_status": "DISEASED",
+    "condition": "Leaf Blight",
+    "is_healthy": false,
+    "display_name": "Grape \u2014 Leaf Blight",
+    "treatment": "Apply mancozeb or copper-based broad-spectrum fungicide and avoid wetting foliage when watering.",
+    "class_index": 24
+  },
+  "Misc": {
+    "raw_name": "Misc",
+    "plant_name": "Plant",
+    "health_status": "DISEASED",
+    "condition": "Leaf Spot / Fungal Disease",
+    "is_healthy": false,
+    "display_name": "Plant \u2014 Leaf Spot / Fungal Disease",
+    "treatment": "Apply broad-spectrum organic copper fungicide and ensure proper sunlight and airflow.",
+    "class_index": 25
+  },
+  "Orange,Haunglongbing_(Citrus_Greening)": {
+    "raw_name": "Orange,Haunglongbing_(Citrus_Greening)",
+    "plant_name": "Orange (Citrus)",
+    "health_status": "DISEASED",
+    "condition": "Citrus Greening (Huanglongbing)",
+    "is_healthy": false,
+    "display_name": "Orange (Citrus) \u2014 Citrus Greening (Huanglongbing)",
+    "treatment": "Control Asian citrus psyllid vectors with systemic insecticides. Provide foliar micronutrients.",
+    "class_index": 26
+  },
+  "Peach leaf": {
+    "raw_name": "Peach leaf",
+    "plant_name": "Peach",
+    "health_status": "DISEASED",
+    "condition": "Leaf Spot / Fungal Disease",
+    "is_healthy": false,
+    "display_name": "Peach \u2014 Leaf Spot / Fungal Disease",
+    "treatment": "Apply broad-spectrum organic copper fungicide and ensure proper sunlight and airflow.",
+    "class_index": 27
+  },
+  "Peach,Bacterial_Spot": {
+    "raw_name": "Peach,Bacterial_Spot",
+    "plant_name": "Peach",
+    "health_status": "DISEASED",
+    "condition": "Bacterial Spot",
+    "is_healthy": false,
+    "display_name": "Peach \u2014 Bacterial Spot",
+    "treatment": "Apply copper bactericide mixed with mancozeb. Avoid handling plants when foliage is wet.",
+    "class_index": 28
+  },
+  "Peach,Healthy": {
+    "raw_name": "Peach,Healthy",
+    "plant_name": "Peach",
+    "health_status": "HEALTHY",
+    "condition": "Healthy",
+    "is_healthy": true,
+    "display_name": "Peach \u2014 Healthy",
+    "treatment": "Peach foliage is healthy with no pathogen lesions detected. Continue current watering and sunlight care routine.",
+    "class_index": 29
+  },
+  "Pepper,Bell_Bacterial_Spot": {
+    "raw_name": "Pepper,Bell_Bacterial_Spot",
+    "plant_name": "Bell Pepper",
+    "health_status": "DISEASED",
+    "condition": "Bacterial Spot",
+    "is_healthy": false,
+    "display_name": "Bell Pepper \u2014 Bacterial Spot",
+    "treatment": "Apply copper bactericide mixed with mancozeb. Avoid handling plants when foliage is wet.",
+    "class_index": 30
+  },
+  "Pepper,Healthy": {
+    "raw_name": "Pepper,Healthy",
+    "plant_name": "Bell Pepper",
+    "health_status": "HEALTHY",
+    "condition": "Healthy",
+    "is_healthy": true,
+    "display_name": "Bell Pepper \u2014 Healthy",
+    "treatment": "Bell Pepper foliage is healthy with no pathogen lesions detected. Continue current watering and sunlight care routine.",
+    "class_index": 31
+  },
+  "Potato leaf early blight": {
+    "raw_name": "Potato leaf early blight",
+    "plant_name": "Potato",
+    "health_status": "DISEASED",
+    "condition": "Early Blight",
+    "is_healthy": false,
+    "display_name": "Potato \u2014 Early Blight",
+    "treatment": "Apply copper-based fungicide or chlorothalonil. Remove infected lower foliage and avoid overhead watering.",
+    "class_index": 32
+  },
+  "Potato leaf late blight": {
+    "raw_name": "Potato leaf late blight",
+    "plant_name": "Potato",
+    "health_status": "DISEASED",
+    "condition": "Late Blight",
+    "is_healthy": false,
+    "display_name": "Potato \u2014 Late Blight",
+    "treatment": "Apply Mancozeb or Metalaxyl/Ridomil fungicide immediately. Prune and destroy severely infected leaves.",
+    "class_index": 33
+  },
+  "Potato,Early_blight": {
+    "raw_name": "Potato,Early_blight",
+    "plant_name": "Potato",
+    "health_status": "DISEASED",
+    "condition": "Early Blight",
+    "is_healthy": false,
+    "display_name": "Potato \u2014 Early Blight",
+    "treatment": "Apply copper-based fungicide or chlorothalonil. Remove infected lower foliage and avoid overhead watering.",
+    "class_index": 34
+  },
+  "Potato,Healthy": {
+    "raw_name": "Potato,Healthy",
+    "plant_name": "Potato",
+    "health_status": "HEALTHY",
+    "condition": "Healthy",
+    "is_healthy": true,
+    "display_name": "Potato \u2014 Healthy",
+    "treatment": "Potato foliage is healthy with no pathogen lesions detected. Continue current watering and sunlight care routine.",
+    "class_index": 35
+  },
+  "Potato,Late_Blight": {
+    "raw_name": "Potato,Late_Blight",
+    "plant_name": "Potato",
+    "health_status": "DISEASED",
+    "condition": "Late Blight",
+    "is_healthy": false,
+    "display_name": "Potato \u2014 Late Blight",
+    "treatment": "Apply Mancozeb or Metalaxyl/Ridomil fungicide immediately. Prune and destroy severely infected leaves.",
+    "class_index": 36
+  },
+  "Raspberry leaf": {
+    "raw_name": "Raspberry leaf",
+    "plant_name": "Raspberry",
+    "health_status": "DISEASED",
+    "condition": "Leaf Spot / Fungal Disease",
+    "is_healthy": false,
+    "display_name": "Raspberry \u2014 Leaf Spot / Fungal Disease",
+    "treatment": "Apply broad-spectrum organic copper fungicide and ensure proper sunlight and airflow.",
+    "class_index": 37
+  },
+  "Raspberry,Healthy": {
+    "raw_name": "Raspberry,Healthy",
+    "plant_name": "Raspberry",
+    "health_status": "HEALTHY",
+    "condition": "Healthy",
+    "is_healthy": true,
+    "display_name": "Raspberry \u2014 Healthy",
+    "treatment": "Raspberry foliage is healthy with no pathogen lesions detected. Continue current watering and sunlight care routine.",
+    "class_index": 38
+  },
+  "Soyabean leaf": {
+    "raw_name": "Soyabean leaf",
+    "plant_name": "Soybean",
+    "health_status": "DISEASED",
+    "condition": "Leaf Spot / Fungal Disease",
+    "is_healthy": false,
+    "display_name": "Soybean \u2014 Leaf Spot / Fungal Disease",
+    "treatment": "Apply broad-spectrum organic copper fungicide and ensure proper sunlight and airflow.",
+    "class_index": 39
+  },
+  "Soybean,Healthy": {
+    "raw_name": "Soybean,Healthy",
+    "plant_name": "Soybean",
+    "health_status": "HEALTHY",
+    "condition": "Healthy",
+    "is_healthy": true,
+    "display_name": "Soybean \u2014 Healthy",
+    "treatment": "Soybean foliage is healthy with no pathogen lesions detected. Continue current watering and sunlight care routine.",
+    "class_index": 40
+  },
+  "Squash Powdery mildew leaf": {
+    "raw_name": "Squash Powdery mildew leaf",
+    "plant_name": "Squash",
+    "health_status": "DISEASED",
+    "condition": "Powdery Mildew",
+    "is_healthy": false,
+    "display_name": "Squash \u2014 Powdery Mildew",
+    "treatment": "Spray potassium bicarbonate or bio-fungicidal neem oil. Ensure adequate sunlight penetration.",
+    "class_index": 41
+  },
+  "Squash,Powdery_Mildew": {
+    "raw_name": "Squash,Powdery_Mildew",
+    "plant_name": "Squash",
+    "health_status": "DISEASED",
+    "condition": "Powdery Mildew",
+    "is_healthy": false,
+    "display_name": "Squash \u2014 Powdery Mildew",
+    "treatment": "Spray potassium bicarbonate or bio-fungicidal neem oil. Ensure adequate sunlight penetration.",
+    "class_index": 42
+  },
+  "Strawberry leaf": {
+    "raw_name": "Strawberry leaf",
+    "plant_name": "Strawberry",
+    "health_status": "DISEASED",
+    "condition": "Leaf Spot / Fungal Disease",
+    "is_healthy": false,
+    "display_name": "Strawberry \u2014 Leaf Spot / Fungal Disease",
+    "treatment": "Apply broad-spectrum organic copper fungicide and ensure proper sunlight and airflow.",
+    "class_index": 43
+  },
+  "Strawberry,Healthy": {
+    "raw_name": "Strawberry,Healthy",
+    "plant_name": "Strawberry",
+    "health_status": "HEALTHY",
+    "condition": "Healthy",
+    "is_healthy": true,
+    "display_name": "Strawberry \u2014 Healthy",
+    "treatment": "Strawberry foliage is healthy with no pathogen lesions detected. Continue current watering and sunlight care routine.",
+    "class_index": 44
+  },
+  "Strawberry,Leaf_Scorch": {
+    "raw_name": "Strawberry,Leaf_Scorch",
+    "plant_name": "Strawberry",
+    "health_status": "DISEASED",
+    "condition": "Leaf Scorch",
+    "is_healthy": false,
+    "display_name": "Strawberry \u2014 Leaf Scorch",
+    "treatment": "Maintain consistent deep soil moisture, mulch root zone, and protect from hot drying winds.",
+    "class_index": 45
+  },
+  "Tomato Early blight leaf": {
+    "raw_name": "Tomato Early blight leaf",
+    "plant_name": "Tomato",
+    "health_status": "DISEASED",
+    "condition": "Early Blight",
+    "is_healthy": false,
+    "display_name": "Tomato \u2014 Early Blight",
+    "treatment": "Apply copper-based fungicide or chlorothalonil. Remove infected lower foliage and avoid overhead watering.",
+    "class_index": 46
+  },
+  "Tomato Septoria leaf spot": {
+    "raw_name": "Tomato Septoria leaf spot",
+    "plant_name": "Tomato",
+    "health_status": "DISEASED",
+    "condition": "Septoria Leaf Spot",
+    "is_healthy": false,
+    "display_name": "Tomato \u2014 Septoria Leaf Spot",
+    "treatment": "Remove infected bottom leaves. Spray organic neem oil or copper hydroxide at 7\u201310 day intervals.",
+    "class_index": 47
+  },
+  "Tomato leaf": {
+    "raw_name": "Tomato leaf",
+    "plant_name": "Tomato",
+    "health_status": "DISEASED",
+    "condition": "Leaf Spot / Fungal Disease",
+    "is_healthy": false,
+    "display_name": "Tomato \u2014 Leaf Spot / Fungal Disease",
+    "treatment": "Apply broad-spectrum organic copper fungicide and ensure proper sunlight and airflow.",
+    "class_index": 48
+  },
+  "Tomato leaf bacterial spot": {
+    "raw_name": "Tomato leaf bacterial spot",
+    "plant_name": "Tomato",
+    "health_status": "DISEASED",
+    "condition": "Bacterial Spot",
+    "is_healthy": false,
+    "display_name": "Tomato \u2014 Bacterial Spot",
+    "treatment": "Apply copper bactericide mixed with mancozeb. Avoid handling plants when foliage is wet.",
+    "class_index": 49
+  },
+  "Tomato leaf late blight": {
+    "raw_name": "Tomato leaf late blight",
+    "plant_name": "Tomato",
+    "health_status": "DISEASED",
+    "condition": "Late Blight",
+    "is_healthy": false,
+    "display_name": "Tomato \u2014 Late Blight",
+    "treatment": "Apply Mancozeb or Metalaxyl/Ridomil fungicide immediately. Prune and destroy severely infected leaves.",
+    "class_index": 50
+  },
+  "Tomato leaf mosaic virus": {
+    "raw_name": "Tomato leaf mosaic virus",
+    "plant_name": "Tomato",
+    "health_status": "DISEASED",
+    "condition": "Mosaic Virus",
+    "is_healthy": false,
+    "display_name": "Tomato \u2014 Mosaic Virus",
+    "treatment": "No chemical cure. Remove and safely dispose of infected plants to protect healthy ones. Control aphid vectors.",
+    "class_index": 51
+  },
+  "Tomato leaf yellow virus": {
+    "raw_name": "Tomato leaf yellow virus",
+    "plant_name": "Tomato",
+    "health_status": "DISEASED",
+    "condition": "Yellow Leaf Curl Virus",
+    "is_healthy": false,
+    "display_name": "Tomato \u2014 Yellow Leaf Curl Virus",
+    "treatment": "Control whitefly vectors using yellow sticky traps and insecticidal soap or imidacloprid spray.",
+    "class_index": 52
+  },
+  "Tomato mold leaf": {
+    "raw_name": "Tomato mold leaf",
+    "plant_name": "Tomato",
+    "health_status": "DISEASED",
+    "condition": "Leaf Mold",
+    "is_healthy": false,
+    "display_name": "Tomato \u2014 Leaf Mold",
+    "treatment": "Reduce greenhouse humidity below 80%, increase ventilation/air circulation, and apply bio-fungicide.",
+    "class_index": 53
+  },
+  "Tomato two spotted spider mites leaf": {
+    "raw_name": "Tomato two spotted spider mites leaf",
+    "plant_name": "Tomato",
+    "health_status": "DISEASED",
+    "condition": "Two-Spotted Spider Mites",
+    "is_healthy": false,
+    "display_name": "Tomato \u2014 Two-Spotted Spider Mites",
+    "treatment": "Spray underside of foliage with insecticidal soap, neem oil, or sulfur miticide.",
+    "class_index": 54
+  },
+  "Tomato,Bacterial_Spot": {
+    "raw_name": "Tomato,Bacterial_Spot",
+    "plant_name": "Tomato",
+    "health_status": "DISEASED",
+    "condition": "Bacterial Spot",
+    "is_healthy": false,
+    "display_name": "Tomato \u2014 Bacterial Spot",
+    "treatment": "Apply copper bactericide mixed with mancozeb. Avoid handling plants when foliage is wet.",
+    "class_index": 55
+  },
+  "Tomato,Early_Blight": {
+    "raw_name": "Tomato,Early_Blight",
+    "plant_name": "Tomato",
+    "health_status": "DISEASED",
+    "condition": "Early Blight",
+    "is_healthy": false,
+    "display_name": "Tomato \u2014 Early Blight",
+    "treatment": "Apply copper-based fungicide or chlorothalonil. Remove infected lower foliage and avoid overhead watering.",
+    "class_index": 56
+  },
+  "Tomato,Healthy": {
+    "raw_name": "Tomato,Healthy",
+    "plant_name": "Tomato",
+    "health_status": "HEALTHY",
+    "condition": "Healthy",
+    "is_healthy": true,
+    "display_name": "Tomato \u2014 Healthy",
+    "treatment": "Tomato foliage is healthy with no pathogen lesions detected. Continue current watering and sunlight care routine.",
+    "class_index": 57
+  },
+  "Tomato,Late_Blight": {
+    "raw_name": "Tomato,Late_Blight",
+    "plant_name": "Tomato",
+    "health_status": "DISEASED",
+    "condition": "Late Blight",
+    "is_healthy": false,
+    "display_name": "Tomato \u2014 Late Blight",
+    "treatment": "Apply Mancozeb or Metalaxyl/Ridomil fungicide immediately. Prune and destroy severely infected leaves.",
+    "class_index": 58
+  },
+  "Tomato,Leaf_Mold": {
+    "raw_name": "Tomato,Leaf_Mold",
+    "plant_name": "Tomato",
+    "health_status": "DISEASED",
+    "condition": "Leaf Mold",
+    "is_healthy": false,
+    "display_name": "Tomato \u2014 Leaf Mold",
+    "treatment": "Reduce greenhouse humidity below 80%, increase ventilation/air circulation, and apply bio-fungicide.",
+    "class_index": 59
+  },
+  "Tomato,Mosaic_Virus": {
+    "raw_name": "Tomato,Mosaic_Virus",
+    "plant_name": "Tomato",
+    "health_status": "DISEASED",
+    "condition": "Mosaic Virus",
+    "is_healthy": false,
+    "display_name": "Tomato \u2014 Mosaic Virus",
+    "treatment": "No chemical cure. Remove and safely dispose of infected plants to protect healthy ones. Control aphid vectors.",
+    "class_index": 60
+  },
+  "Tomato,Septoria_leaf_Spot": {
+    "raw_name": "Tomato,Septoria_leaf_Spot",
+    "plant_name": "Tomato",
+    "health_status": "DISEASED",
+    "condition": "Septoria Leaf Spot",
+    "is_healthy": false,
+    "display_name": "Tomato \u2014 Septoria Leaf Spot",
+    "treatment": "Remove infected bottom leaves. Spray organic neem oil or copper hydroxide at 7\u201310 day intervals.",
+    "class_index": 61
+  },
+  "Tomato,Spider_Mite": {
+    "raw_name": "Tomato,Spider_Mite",
+    "plant_name": "Tomato",
+    "health_status": "DISEASED",
+    "condition": "Two-Spotted Spider Mites",
+    "is_healthy": false,
+    "display_name": "Tomato \u2014 Two-Spotted Spider Mites",
+    "treatment": "Spray underside of foliage with insecticidal soap, neem oil, or sulfur miticide.",
+    "class_index": 62
+  },
+  "Tomato,Target_Spot": {
+    "raw_name": "Tomato,Target_Spot",
+    "plant_name": "Tomato",
+    "health_status": "DISEASED",
+    "condition": "Target Spot",
+    "is_healthy": false,
+    "display_name": "Tomato \u2014 Target Spot",
+    "treatment": "Apply azoxystrobin or chlorothalonil fungicide. Ensure adequate plant spacing for airflow.",
+    "class_index": 63
+  },
+  "Tomato,Yellow_Leaf_Curl_Virus": {
+    "raw_name": "Tomato,Yellow_Leaf_Curl_Virus",
+    "plant_name": "Tomato",
+    "health_status": "DISEASED",
+    "condition": "Yellow Leaf Curl Virus",
+    "is_healthy": false,
+    "display_name": "Tomato \u2014 Yellow Leaf Curl Virus",
+    "treatment": "Control whitefly vectors using yellow sticky traps and insecticidal soap or imidacloprid spray.",
+    "class_index": 64
+  },
+  "grape leaf": {
+    "raw_name": "grape leaf",
+    "plant_name": "Grape",
+    "health_status": "DISEASED",
+    "condition": "Leaf Spot / Fungal Disease",
+    "is_healthy": false,
+    "display_name": "Grape \u2014 Leaf Spot / Fungal Disease",
+    "treatment": "Apply broad-spectrum organic copper fungicide and ensure proper sunlight and airflow.",
+    "class_index": 65
+  },
+  "grape leaf black rot": {
+    "raw_name": "grape leaf black rot",
+    "plant_name": "Grape",
+    "health_status": "DISEASED",
+    "condition": "Black Rot",
+    "is_healthy": false,
+    "display_name": "Grape \u2014 Black Rot",
+    "treatment": "Prune affected branches/vines. Apply captan or copper fungicide before rainy weather periods.",
+    "class_index": 66
+  }
+}
