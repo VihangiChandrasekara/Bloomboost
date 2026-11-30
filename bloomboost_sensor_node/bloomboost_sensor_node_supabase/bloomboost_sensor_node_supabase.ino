@@ -1,0 +1,2 @@
+ALTER TABLE sensor_data ALTER COLUMN temperature DROP NOT NULL;
+ALTER TABLE sensor_data ALTER COLUMN humidity DROP NOT NULL;
