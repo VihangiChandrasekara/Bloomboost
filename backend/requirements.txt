@@ -1,0 +1,31 @@
+# ============================================================
+#  BloomBoost Python Backend Dependencies
+#  backend/requirements.txt
+#
+#  HOW TO INSTALL:
+#    Open Command Prompt / Terminal, navigate to the backend folder:
+#      cd "C:\...\bloomboost\backend"
+#    Then run:
+#      pip install -r requirements.txt
+# ============================================================
+
+# Web framework
+flask==3.0.3
+flask-cors==4.0.1          # Allows Flutter web app to call this API
+
+# Database connector (PyMySQL for XAMPP MySQL)
+pymysql==1.1.1
+
+# Password hashing
+bcrypt==4.1.3
+
+# JWT authentication tokens
+PyJWT==2.8.0
+
+# AI / Machine Learning (for plant recommendation engine)
+scikit-learn==1.5.1
+numpy==1.26.4
+pandas==2.2.2              # Useful for data manipulation
+
+# Utility
+python-dotenv==1.0.1       # Load .env files for secrets
